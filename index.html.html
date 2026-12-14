@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Abel Gorfu | Video Editor</title>
+<meta name="claude:search" content="Portfolio website of Abel Gorfu, a freelance video editor for Shorts, Reels, TikTok and YouTube. Clean minimal light design with mint accents. Visitors watch the showreel, browse short-form and YouTube edits, compare before/after edits and book through Telegram. Similar to a creator or freelancer portfolio template.">
+<meta name="description" content="Abel Gorfu, freelance video editor. Clean edits, smooth stories. Shorts, Reels and YouTube editing. Book on Telegram.">
+<meta property="og:title" content="Abel Gorfu | Video Editor">
+<meta property="og:description" content="Clean edits. Smooth stories. Videos that hold attention.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAFAF8;--ink:#111;--mut:#6b6f6c;--mint:#2DD4A0;--mint-d:#1FB589;--tint:#E6FBF3;--line:#e6e8e5;--card:#fff;--r:18px;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+h1,h2,h3{line-height:1.12;margin:0}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em}
+.eyebrow{display:inline-block;background:var(--tint);color:#0a7a58;font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:99px;margin-bottom:14px}
+.sub{color:var(--mut);max-width:560px;margin:12px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:inherit;font-weight:700;padding:13px 22px;border-radius:99px;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.mint{background:var(--mint);border-color:var(--mint);color:#06281d}
+.btn.mint:hover{background:var(--mint-d);border-color:var(--mint-d)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+nav{position:sticky;top:0;z-index:20;background:rgba(250,250,248,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:800;font-size:1.15rem}.logo b{color:var(--mint-d)}
+.links{display:flex;gap:26px;align-items:center;font-weight:500;font-size:.95rem}
+.links a:hover{color:var(--mint-d)}
+.burger{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer}
+.hero{padding:90px 0 40px}
+.hero p{font-size:1.15rem;color:var(--mut);max-width:560px;margin:20px 0 30px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.tags span{border:1px solid var(--line);background:var(--card);padding:6px 14px;border-radius:99px;font-size:.85rem;font-weight:500}
+.reel{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:linear-gradient(135deg,#d9fbee,#f1f5f2);border:1px solid var(--line);box-shadow:0 20px 50px -25px rgba(0,0,0,.25);display:grid;place-items:center;margin-top:34px}
+.reel video,.reel iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.play{width:78px;height:78px;border-radius:50%;background:var(--mint);display:grid;place-items:center;border:0;cursor:pointer;box-shadow:0 10px 30px rgba(45,212,160,.5);transition:.2s}
+.play:hover{transform:scale(1.07)}
+.play svg{width:28px;fill:#06281d;margin-left:4px}
+.reel .hint{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:var(--mut);font-size:.85rem}
+.tabs{display:flex;gap:8px;margin:26px 0;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--card);font:inherit;font-weight:600;padding:9px 18px;border-radius:99px;cursor:pointer}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;align-items:start}
+.card{position:relative;border-radius:var(--r);overflow:hidden;background:var(--card);border:1px solid var(--line);cursor:pointer;transition:.25s;padding:0;font:inherit;text-align:left;width:100%}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px -22px rgba(0,0,0,.35)}
+.thumb{aspect-ratio:9/16;background:linear-gradient(160deg,#dffbf0,#eef2ef);position:relative;display:grid;place-items:center}
+.card.long .thumb{aspect-ratio:16/9}
+.thumb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pi{position:relative;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;opacity:.9;transition:.2s}
+.card:hover .pi{background:var(--mint);transform:scale(1.1)}
+.pi svg{width:20px;margin-left:3px}
+.cap{padding:12px 14px;font-weight:700;font-size:.95rem;display:flex;justify-content:space-between;gap:8px}
+.cap small{color:var(--mut);font-weight:500}
+.ph .cap{color:var(--mut)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:34px}
+.s{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.ic{width:46px;height:46px;border-radius:14px;background:var(--tint);display:grid;place-items:center;font-size:1.4rem;margin-bottom:14px}
+.s h3{font-size:1.1rem;margin-bottom:6px}.s p{color:var(--mut);margin:0 0 12px;font-size:.93rem}
+.s ul{margin:0;padding:0;list-style:none;font-size:.88rem}
+.s li::before{content:"✓ ";color:var(--mint-d);font-weight:800}
+.ba{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:34px}
+.cmp{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#e9eeeb;user-select:none}
+.cmp .l{position:absolute;inset:0;background-size:cover;background-position:center;display:grid;place-items:center;color:var(--mut);font-weight:700}
+.cmp .b{clip-path:inset(0 50% 0 0);background-color:#cfd5d1;filter:grayscale(.9) contrast(.8)}
+.cmp .b.noimg{filter:none;background:repeating-linear-gradient(45deg,#d4d9d5,#d4d9d5 12px,#cbd1cc 12px,#cbd1cc 24px)}
+.cmp .a.noimg{background:linear-gradient(135deg,#bff5df,#e6fbf3)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;z-index:3}
+.bar{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--mint);z-index:2;pointer-events:none}
+.bar::after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--mint);display:grid;place-items:center;font-weight:800}
+.tg{position:absolute;top:10px;z-index:2;background:#fff;border-radius:99px;font-size:.72rem;font-weight:700;padding:3px 10px}
+.about{display:grid;grid-template-columns:320px 1fr;gap:44px;align-items:center}
+.photo {
+    aspect-ratio: 4 / 5;
+    border-radius: 24px;
+    background: linear-gradient(...);
+    border: 1px solid var(--line);
+    display: grid;
+    place-items: center;
+    font-size: 5rem;
+    font-weight: 800;
+}.badge{display:inline-block;margin-top:18px;border:1px solid var(--mint);background:var(--tint);padding:8px 16px;border-radius:99px;font-weight:700}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.tools span{background:var(--card);border:1px solid var(--line);padding:12px 20px;border-radius:14px;font-weight:700}
+.cta{background:var(--ink);color:#fff;border-radius:28px;text-align:center;padding:64px 24px}
+.cta p{color:#b8bdb9;margin:12px auto 26px;max-width:480px}
+footer{padding:30px 0 90px;color:var(--mut);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--mint);color:#06281d;border-radius:99px;padding:13px 20px;font-weight:800;box-shadow:0 10px 30px rgba(45,212,160,.55)}
+.mng{position:fixed;left:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--ink);color:#fff;border:0;font:inherit;font-weight:700;border-radius:99px;padding:13px 20px;cursor:pointer}
+.ov{position:fixed;inset:0;background:rgba(10,12,11,.7);z-index:50;display:none;place-items:center;padding:20px;overflow:auto}
+.ov.on{display:grid}
+.box{background:#fff;border-radius:22px;padding:22px;width:100%;max-width:520px;position:relative}
+.box.vid{max-width:min(92vw,900px);background:#000;padding:0;overflow:hidden}
+.box.vid video,.box.vid iframe{display:block;width:100%;max-height:82vh;border:0;aspect-ratio:16/9;background:#000}
+.box.vid.v video{aspect-ratio:9/16;max-width:420px;margin:0 auto}
+.x{position:absolute;top:10px;right:12px;z-index:2;border:0;background:#fff;border-radius:50%;width:34px;height:34px;font-size:1.1rem;cursor:pointer}
+.box h3{margin-bottom:4px}
+.box label{display:block;font-weight:600;font-size:.85rem;margin:12px 0 4px}
+.box input[type=text],.box input[type=url],.box select{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.box small{color:var(--mut);display:block;margin-top:4px}
+.list{margin-top:16px;border-top:1px solid var(--line);padding-top:10px;max-height:190px;overflow:auto}
+.list div{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;font-size:.9rem}
+.list button{border:0;background:none;color:#c0392b;font-weight:700;cursor:pointer}
+.msg{margin-top:10px;font-weight:600;font-size:.88rem}
+.rv{opacity:0;transform:translateY(22px);transition:.7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:780px){.links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px;border-bottom:1px solid var(--line);align-items:flex-start}.links.open{display:flex}.burger{display:block}.about{grid-template-columns:1fr}.photo{max-width:260px}section{padding:60px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+/* Fix About Me profile image */
+section#about .photo {
+    width: 280px !important;
+    height: 280px !important;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    overflow: hidden;
+    padding: 0;
+    margin: 0 auto;
+    display: block;
+    flex-shrink: 0;
+    background: transparent;
+}
+
+section#about .photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    display: block;
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#top">Abel<b>.</b>Gorfu</a>
+<button class="burger" id="bg" aria-label="Menu">☰</button>
+<div class="links" id="lk">
+<a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#tools">Tools</a>
+<a class="btn mint tg-l" target="_blank" rel="noopener">Book on Telegram</a>
+</div></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<span class="eyebrow">Video Editor · Shorts, Reels &amp; YouTube</span>
+<h1>Clean edits. Smooth stories.<br>Videos that hold attention.</h1>
+<p>I turn raw footage into scroll-stopping Shorts and binge-worthy YouTube videos.</p>
+<div class="tags"><span>Shorts / Reels / TikTok</span></div>
+</div></header>
+<section id="showreel" style="padding-top:40px"><div class="wrap rv">
+<h2>Showreel</h2>
+<div class="reel" id="reel"></div>
+</div></section>
+
+<section id="work"><div class="wrap rv">
+<h2>Selected work</h2><p class="sub">Tap any video to watch it.</p>
+<div class="tabs" id="tabs"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="services"><div class="wrap rv">
+<h2>Services</h2><p class="sub">Everything you need to go from raw clips to published.</p>
+<div class="svc">
+<div class="s"><div class="ic">⚡</div><h3>Short-form editing</h3><p>Fast, punchy cuts built for retention.</p><ul><li>Reels, Shorts, TikTok</li><li>Hooks &amp; pacing</li><li>Captions</li></ul></div>
+<div class="s"><div class="ic">🎬</div><h3>YouTube editing</h3><p>Story-first long-form edits.</p><ul><li>Smooth transitions</li><li>B-roll &amp; overlays</li><li>Intro/outro</li></ul></div>
+<div class="s"><div class="ic">✨</div><h3>Motion graphics</h3><p>Visuals that explain and impress.</p><ul><li>Animated titles</li><li>Lower thirds</li><li>Logo reveals</li></ul></div>
+<div class="s"><div class="ic">🎧</div><h3>Color &amp; sound</h3><p>The final polish.</p><ul><li>Color grading</li><li>Audio cleanup</li><li>Music &amp; SFX</li></ul></div>
+</div></div></section>
+
+<section id="about"><div class="wrap rv about">
+<div class="photo">
+  <img src="./images/my-picture.jpg" alt="My Picture">
+</div>
+<div><span class="eyebrow">About me</span><h2>Hi, I am Abel.</h2>
+<p class="sub" style="max-width:none">A creative video editor passionate about turning ideas into engaging visual stories. I specialize in clean edits, smooth transitions, motion graphics, and compelling visuals that capture attention and communicate ideas effectively.</p>
+<span class="badge">2+ years of experience</span></div>
+</div></section>
+
+<section id="tools"><div class="wrap rv">
+<h2>Tools I use</h2>
+<div class="tools"><span>Premiere Pro</span><span>After Effects</span><span>CapCut</span><span>Photoshop</span></div>
+</div></section>
+
+<section><div class="wrap rv"><div class="cta">
+<h2>Let’s make your videos stand out</h2>
+<p>Send me a message and tell me about your project.</p>
+<a class="btn mint tg-l" target="_blank" rel="noopener">Message me on Telegram</a>
+</div></div></section>
+
+<footer><div class="wrap"><span>© 2026 Abel Gorfu</span><span><a class="tg-l" target="_blank" rel="noopener" style="color:var(--ink);font-weight:700">Telegram @its_abel0</a> · <a href="#top">Back to top ↑</a></span></div></footer>
+
+<a class="fab tg-l" target="_blank" rel="noopener" aria-label="Message Abel on Telegram">✈ Telegram</a>
+
+<div class="ov" id="pm"><div class="box vid" id="pb"><button class="x" aria-label="Close">✕</button><div id="pv"></div></div></div>
+
+
+
+<script type="application/json" id="data">
+{
+  "videos": [
+    {
+      "title": "short1",
+      "cat": "short",
+      "kind": "file",
+      "src": "./videos/short1.mp4",
+      "reel": false
+    },
+    {
+      "title": "short2",
+      "cat": "short",
+      "kind": "file",
+      "src": "./videos/short2.mp4",
+      "reel": false
+    },
+    {
+      "title": "short3",
+      "cat": "short",
+      "kind": "file",
+      "src": "./videos/short3.mp4",
+      "reel": false
+    },
+    {
+      "title": "short4",
+      "cat": "short",
+      "kind": "file",
+      "src": "./videos/short4.mp4",
+      "reel": false
+    },
+    {
+      "title": "youtube1",
+      "cat": "long",
+      "kind": "file",
+      "src": "./videos/youtube1.mp4",
+      "reel": false
+    },
+    {
+      "title": "youtube2",
+      "cat": "long",
+      "kind": "file",
+      "src": "./videos/youtube2.mp4",
+      "reel": false
+    },
+    {
+      "title": "showreel",
+      "cat": "long",
+      "kind": "file",
+      "src": "./videos/showreel.mp4",
+      "reel": true
+    }
+  ],
+  "ba": []
+}
+</script>
+
+<script>
+const TG="https://t.me/its_abel0";
+document.querySelectorAll(".tg-l").forEach(a=>a.href=TG);
+const D=JSON.parse(document.getElementById("data").textContent);
+const $=id=>document.getElementById(id);
+const PLAY='<svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>';
+function h(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+$("bg").onclick=()=>$("lk").classList.toggle("open");
+$("lk").onclick=()=>$("lk").classList.remove("open");
+
+/* media element for an item */
+function media(v,autoplay){
+  if(v.kind==="yt"){const f=h("iframe");f.src="https://www.youtube.com/embed/"+v.src+(autoplay?"?autoplay=1":"");f.allow="autoplay; fullscreen";f.allowFullscreen=true;f.title=v.title;return f}
+  const m=h("video");m.src=v.src;m.controls=true;m.playsInline=true;if(autoplay)m.autoplay=true;return m;
+}
+function openPlayer(v){
+  const pv=$("pv");pv.replaceChildren();
+  $("pb").classList.toggle("v",v.cat==="short"&&v.kind!=="yt");
+  pv.append(media(v,true));
+  if(v.kind==="yt"){const a=h("a","",""); a.href="https://youtu.be/"+v.src;a.target="_blank";a.rel="noopener";a.textContent="Open on YouTube ↗";a.style.cssText="display:block;color:#fff;text-align:center;padding:10px;font-size:.85rem";pv.append(a)}
+  $("pm").classList.add("on");
+}
+function closeAll(){document.querySelectorAll(".ov").forEach(o=>o.classList.remove("on"));$("pv").replaceChildren()}
+document.querySelectorAll(".ov").forEach(o=>o.addEventListener("click",e=>{if(e.target===o||e.target.classList.contains("x"))closeAll()}));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll()});
+
+/* showreel */
+function renderReel(){
+  const r=$("reel");r.replaceChildren();
+  const v=D.videos.find(x=>x.reel);
+  if(!v){const b=h("button","play");b.innerHTML=PLAY;b.setAttribute("aria-label","Showreel placeholder");r.append(b,h("div","hint","Your showreel will appear here. Add it with “Manage videos”."));return}
+  const b=h("button","play");b.innerHTML=PLAY;b.setAttribute("aria-label","Play showreel");
+  r.append(b);
+  b.onclick=()=>{r.replaceChildren(media(v,true))};
+}
+/* portfolio */
+let filter="all";
+function renderTabs(){
+  const t=$("tabs");t.replaceChildren();
+  [["all","All"],["short","Shorts & Reels"],["long","YouTube"]].forEach(([k,l])=>{
+    const b=h("button","tab"+(filter===k?" on":""),l);b.onclick=()=>{filter=k;renderTabs();renderGrid()};t.append(b)});
+}
+function renderGrid(){
+  const g=$("grid");g.replaceChildren();
+  const list=D.videos.filter(v=>!v.reel&&(filter==="all"||v.cat===filter));
+  if(!list.length){
+    for(let i=0;i<6;i++){const long=(filter==="long")||(filter==="all"&&i%3===2);
+      const c=h("div","card ph"+(long?" long":""));const t=h("div","thumb");const p=h("div","pi");p.innerHTML=PLAY;t.append(p);
+      c.append(t,h("div","cap","Your video here"));g.append(c)}
+    return;
+  }
+  list.forEach(v=>{
+    const c=h("button","card"+(v.cat==="long"?" long":""));
+    const t=h("div","thumb");
+    if(v.kind==="file"){const m=h("video");m.src=v.src+"#t=0.5";m.preload="metadata";m.muted=true;m.playsInline=true;t.append(m)}
+    const p=h("div","pi");p.innerHTML=PLAY;t.append(p);
+    const cap=h("div","cap");cap.append(h("span","",v.title),h("small","",v.cat==="short"?"Short":"YouTube"));
+    c.append(t,cap);c.onclick=()=>openPlayer(v);g.append(c);
+  });
+}
+/* before/after */
+function renderBA(){
+  const w=$("ba");w.replaceChildren();
+  const items=D.ba.length?D.ba:[{title:"Color grade"},{title:"Cleanup & pacing"}];
+  items.forEach(it=>{
+    const box=h("div");const c=h("div","cmp");
+    const a=h("div","l a"+(it.after?"":" noimg"),it.after?"":"After");
+    const b=h("div","l b"+(it.before?"":" noimg"),it.before?"":"Before");
+    if(it.after)a.style.backgroundImage="url("+it.after+")";
+    if(it.before)b.style.backgroundImage="url("+it.before+")";
+    const bar=h("div","bar"),t1=h("span","tg","Before"),t2=h("span","tg","After");t1.style.left="10px";t2.style.right="10px";
+    const r=h("input");r.type="range";r.min=0;r.max=100;r.value=50;r.setAttribute("aria-label","Before and after slider");
+    r.oninput=()=>{b.style.clipPath="inset(0 "+(100-r.value)+"% 0 0)";bar.style.left=r.value+"%"};
+    c.append(a,b,bar,t1,t2,r);
+    box.append(c,Object.assign(h("p","", it.title),{style:"font-weight:700;margin:10px 4px 0"}));w.append(box);
+  });
+}
+renderReel();renderTabs();renderGrid();
+
+/* scroll reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+
+</script>
+</body>
+</html>
